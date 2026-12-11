@@ -20,8 +20,9 @@
       <ul id="nav-links" class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#artifacts">Artifacts</a></li>
+        <li><a href="#artifacts">Research</a></li>
         <li><a href="#reflection">Reflection</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -35,15 +36,8 @@
         <div>
           <p class="eyebrow">ePortfolio</p>
           <h1>Steve Mitchell</h1>
-          <p class="lede">
-            <!-- EDIT: one or two sentences on your purpose. What do you want your work to do for people? -->
-            I build things that make complicated systems easier to understand, and I learn best
-            by taking ideas from the classroom into the real world.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projects">See my projects</a>
-            <a class="btn" href="assets/docs/resume.pdf">Download résumé</a>
-          </div>
+          <!-- EDIT: your own one-line statement (optional). Delete this line if you don't want one. -->
+          <p class="lede">Creating secure, data driven solutions</p>
         </div>
         <figure class="portrait">
           <!-- EDIT: put a photo at assets/img/portrait.jpg -->
@@ -54,18 +48,45 @@
 
     <!-- ============ ABOUT ============ -->
     <section id="about" class="section">
-      <div class="container narrow">
+      <div class="container">
         <h2>About me</h2>
-        <p>
-          <!-- EDIT: 3–5 sentences. Who you are, what you study, what drives you, where you're heading. -->
-          I'm a [program, e.g. Engineering] student at the [University of Victoria] with an interest in
-          [your field]. Outside class I [a hobby or commitment that says something about you].
-          My goal is to [career or life purpose — be specific].
-        </p>
-        <div class="values">
-          <div class="value"><h3>Curious</h3><p>[One line on how you approach new problems.]</p></div>
-          <div class="value"><h3>Collaborative</h3><p>[One line on how you work with others.]</p></div>
-          <div class="value"><h3>Practical</h3><p>[One line on turning ideas into results.]</p></div>
+        <!-- EDIT: your own words, e.g. your move from data science into cybersecurity -->
+        <p class="about-text">I'm a Data Scientist and Machine Learning Engineer with over five years of experience building and deploying production machine learning systems.
+          I also have over ten years of experience managing a small business which has enabled me to work well alone or with a group. My goal once I complete my Master's degree is to work where machine learning and statistics apply to cybersecurity.
+        I'm particularly interested in data drift and feature engineering from non-stationary data. When I'm not working, I enjoy teaching my three boys and engaging them in sports and intellectual activities.</p>
+
+        <div class="stats">
+          <div class="stat"><span class="num">5+</span><span class="label">years building and deploying production ML systems</span></div>
+          <div class="stat"><span class="num">10+</span><span class="label">years of running a small business</span></div>
+          <div class="stat"><span class="num">4</span><span class="label">years of structured technical mentorship and lecturing</span></div>
+        </div>
+
+        <h3 class="sub">Skills</h3>
+        <div class="skills">
+          <div class="skill-group">
+            <h4>Deep learning &amp; computer vision</h4>
+            <p class="chips"><span>PyTorch</span><span>TensorFlow</span><span>Satellite imagery</span><span>Predictive modelling</span></p>
+          </div>
+          <div class="skill-group">
+            <h4>Image processing &amp; generation</h4>
+            <p class="chips"><span>OpenCV</span><span>Latent diffusion models</span><span>Variational autoencoders</span></p>
+          </div>
+          <div class="skill-group">
+            <h4>Machine learning methods</h4>
+            <p class="chips"><span>Reinforcement learning (portfolio optimization)</span><span>Ensemble methods (XGBoost)</span></p>
+          </div>
+          <div class="skill-group">
+            <h4>Python engineering</h4>
+            <p class="chips"><span>Code optimization</span><span>Docker containerization</span><span>Git version control</span><span>End-to-end ML lifecycle</span></p>
+          </div>
+          <div class="skill-group">
+            <h4>Algorithm development</h4>
+            <p class="chips"><span>Embedded constraints</span><span>Cloud environments</span><span>Production-grade code quality</span></p>
+          </div>
+          <div class="skill-group">
+            <h4>Optimization and parallelization</h4>
+            <p class="chips"><span>Ray tune</span><span>Optuna and bayesian optimization</span><span>Weights and biases</span><span>Asynchronous successive halving algorithm (ASHA) scheduler</span></p>
+          </div>
         </div>
       </div>
     </section>
@@ -73,67 +94,108 @@
     <!-- ============ EXPERIENCE ============ -->
     <section id="experience" class="section alt">
       <div class="container">
-        <h2>Education &amp; experience</h2>
-        <div class="tabs" role="tablist" aria-label="Experience categories">
-          <button role="tab" aria-selected="true" aria-controls="tab-edu" id="t-edu">Education</button>
-          <button role="tab" aria-selected="false" aria-controls="tab-work" id="t-work" tabindex="-1">Employment</button>
-          <button role="tab" aria-selected="false" aria-controls="tab-vol" id="t-vol" tabindex="-1">Volunteer</button>
-          <button role="tab" aria-selected="false" aria-controls="tab-extra" id="t-extra" tabindex="-1">Extracurricular</button>
-        </div>
-
-        <div id="tab-edu" role="tabpanel" aria-labelledby="t-edu" class="timeline">
+        <h2>Experience</h2>
+        <div class="timeline">
           <article class="entry">
-            <p class="when">20XX – present</p>
+            <p class="when">2020 – Present</p>
             <div>
-              <h3>[Degree / Program]</h3>
-              <p class="where">University of Victoria</p>
-              <p>[Focus areas, notable courses, GPA or awards if you want to share them.]</p>
-            </div>
-          </article>
-          <article class="entry">
-            <p class="when">20XX – 20XX</p>
-            <div>
-              <h3>[Previous school or diploma]</h3>
-              <p class="where">[Institution]</p>
-              <p>[What you studied and one thing it gave you.]</p>
-            </div>
-          </article>
-        </div>
-
-        <div id="tab-work" role="tabpanel" aria-labelledby="t-work" class="timeline" hidden>
-          <article class="entry">
-            <p class="when">20XX – 20XX</p>
-            <div>
-              <h3>[Job title]</h3>
-              <p class="where">[Employer, City]</p>
+              <h3>Data Scientist &amp; ML Engineer</h3>
+              <p class="where">High Voltage Research &amp; Results (Self-Employed)</p>
               <ul>
-                <li>[Responsibility or achievement, ideally with a number.]</li>
-                <li>[Skill used or learned on the job.]</li>
+                <li>Designed, implemented, and maintain production ML systems across deep learning — owning the full development lifecycle from algorithm design through deployment, monitoring, and improvement roadmap</li>
+                <li>Applied robust model evaluation methodology throughout: train/val/test partitioning, cross-validation, calibration checks, and statistically sound model comparison — consistently asking whether performance generalizes or reflects artefacts of the training set</li>
+                <li>Collected and preprocessed data; structured validation and anomaly detection applied to ensure data quality before training or inference</li>
+                <li>Deployed and monitored live apps</li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry">
+            <p class="when">2022 – 2025</p>
+            <div>
+              <h3>Data Science Mentor &amp; Instructor</h3>
+              <p class="where">Lighthouse Labs · Vancouver, BC</p>
+              <ul>
+                <li>Conducted regular code reviews for student ML projects — providing feedback on architecture decisions, code quality, and algorithm implementation</li>
+                <li>Mentored students in data science concepts and projects</li>
+                <li>Lectured on data science topics</li>
+                <li>Built and maintained reusable project templates and automation scripts adopted into curriculum, reviewed main company repository</li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry">
+            <p class="when">2022 – 2026</p>
+            <div>
+              <h3>Data Analysis &amp; ML Tutor</h3>
+              <p class="where">Career Foundry · Remote</p>
+              <ul>
+                <li>Provided 1:1 mentoring in machine learning, statistical modelling, and analytical methodology</li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry">
+            <p class="when">2010 – 2020</p>
+            <div>
+              <h3>Principal</h3>
+              <p class="where">Northwest Painting Ltd.</p>
+              <ul>
+                <li>Started a contracting company by working the tools, cold calling construction and property management companies to build lasting relationships</li>
+                <li>Managed a team of up to ten people at peak season</li>
               </ul>
             </div>
           </article>
         </div>
 
-        <div id="tab-vol" role="tabpanel" aria-labelledby="t-vol" class="timeline" hidden>
-          <article class="entry">
-            <p class="when">20XX</p>
-            <div>
-              <h3>[Volunteer role]</h3>
-              <p class="where">[Organization]</p>
-              <p>[What you did, who it helped, and why it mattered to you.]</p>
+        <div class="two-col">
+          <div>
+            <h2 id="education">Education</h2>
+            <div class="timeline">
+              <article class="entry">
+                <p class="when">Current</p>
+                <div>
+                  <h3>MEng. Master of Telecommunications and Information Security (MTIS)</h3>
+                  <p class="where">University of Victoria</p>
+                </div>
+              </article>
+              <article class="entry">
+                <p class="when">2021</p>
+                <div>
+                  <h3>Data Science Certificate</h3>
+                  <p class="where">Lighthouse Labs</p>
+                </div>
+              </article>
+              <article class="entry">
+                <p class="when">2010</p>
+                <div>
+                  <h3>BSc. Geography / Geomatics</h3>
+                  <p class="where">University of Victoria</p>
+                </div>
+              </article>
             </div>
-          </article>
-        </div>
+          </div>
+          <div>
+            <h2 id="volunteer">Volunteer</h2>
+            <!-- To add years, put <p class="when">2015</p> before the <div> and remove "nodate" -->
+            <div class="timeline">
+              <article class="entry nodate">
+                <div>
+                  <h3>Junior Ski Patrol</h3>
+                </div>
+              </article>
+              <article class="entry nodate">
+                <div>
+                  <h3>Dog Walker</h3>
+                  <p class="where">SPCA</p>
+                </div>
+              </article>
+            </div>
 
-        <div id="tab-extra" role="tabpanel" aria-labelledby="t-extra" class="timeline" hidden>
-          <article class="entry">
-            <p class="when">20XX – present</p>
-            <div>
-              <h3>[Club, team, or activity]</h3>
-              <p class="where">[Where]</p>
-              <p>[Your role and what you got out of it.]</p>
+            <h2 id="extracurricular" class="spaced">Extracurricular</h2>
+            <div class="timeline">
+              <article class="entry nodate"><div><h3>Hockey</h3></div></article>
+              <article class="entry nodate"><div><h3>Mountain biking</h3></div></article>
+              <article class="entry nodate"><div><h3>Algorithmic trading</h3></div></article>
             </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
@@ -142,49 +204,46 @@
     <section id="projects" class="section">
       <div class="container">
         <h2>Projects</h2>
-        <p class="section-intro">Academic and industry work. Each card lists the objective, what I did, the outcome, and the skills I came away with.</p>
 
         <div class="projects">
-          <!-- Copy this <article> block for each project -->
+          <!-- To add a project, copy one <article class="project"> block -->
           <article class="project">
-            <div class="project-media">
-              <img src="assets/img/project1.jpg" alt="[Describe the image]" loading="lazy" onerror="this.parentElement.classList.add('empty')">
+            <div class="project-stats">
+              <div><span class="num">~600</span><span class="label">US equities</span></div>
+              <div><span class="num">3,600+</span><span class="label">parameter combinations</span></div>
+              <div><span class="num">5</span><span class="label">CV folds, 2016–2023</span></div>
             </div>
             <div class="project-body">
-              <p class="tag">[Course code or Company] · [Term/Year]</p>
-              <h3>[Project title]</h3>
-              <dl>
-                <dt>Objective</dt>
-                <dd>[What problem were you solving, and for whom?]</dd>
-                <dt>My role</dt>
-                <dd>[What you personally did: design, code, testing, writing, leading.]</dd>
-                <dt>Outcome</dt>
-                <dd>[The result: a working prototype, a grade, a metric, a client decision.]</dd>
-                <dt>Skills gained</dt>
-                <dd class="chips"><span>[Skill]</span><span>[Tool]</span><span>[Method]</span></dd>
-              </dl>
-              <a class="link" href="#artifacts">View artifacts →</a>
+              <p class="tag"><span class="live">Live</span> Interactive Brokers</p>
+              <h3>Systematic Momentum / Trend-Following Equity Strategy</h3>
+              <p>Fully automated quantitative trading system deployed on a live IBKR account. Universe of ~600 US equities (S&amp;P 500, Nasdaq-100, Dow 30). Monthly rebalancing with daily signal computation.</p>
+              <ul>
+                <li><strong>Signal construction:</strong> cross-sectional return ranking with configurable lookback and skip period to suppress short-term reversal; gated by Ehlers Super Smoother Filter (SSF) trend filter and EMA-smoothed volatility index (VIX) regime shutoff</li>
+                <li><strong>Backtesting:</strong> expanding-window cross-validation (5 folds, 2016–2023) on non-overlapping slices to prevent lookahead bias; bayesian search over 3,600+ parameter combinations with Ray parallel execution; held-out test window kept strictly separate throughout model selection</li>
+                <li><strong>Backtesting:</strong> developed proprietary optimization method based on fold variance and performance difference from validation folds</li>
+                <li><strong>Infrastructure:</strong> automated daily OHLCV pipeline via IB Gateway stored as Parquet; post-close order execution with position diffing, lot rounding, and notional minimums; Streamlit dashboard tracking live portfolio weights and equity curve vs. benchmark</li>
+              </ul>
+              <a class="btn btn-primary" href="https://highvoltage.tail6ec8d.ts.net/" target="_blank" rel="noopener">Open dashboard →</a>
             </div>
           </article>
 
           <article class="project">
-            <div class="project-media">
-              <img src="assets/img/project2.jpg" alt="[Describe the image]" loading="lazy" onerror="this.parentElement.classList.add('empty')">
+            <div class="project-stats">
+              <div><span class="num">9.8%</span><span class="label">CAGR</span></div>
+              <div><span class="num">2.98</span><span class="label">Sharpe ratio</span></div>
+              <div><span class="num">1.88%</span><span class="label">max drawdown</span></div>
             </div>
             <div class="project-body">
-              <p class="tag">[Course code or Company] · [Term/Year]</p>
-              <h3>[Project title]</h3>
-              <dl>
-                <dt>Objective</dt>
-                <dd>[What problem were you solving, and for whom?]</dd>
-                <dt>My role</dt>
-                <dd>[What you personally did.]</dd>
-                <dt>Outcome</dt>
-                <dd>[The result.]</dd>
-                <dt>Skills gained</dt>
-                <dd class="chips"><span>[Skill]</span><span>[Tool]</span></dd>
-              </dl>
-              <a class="link" href="#artifacts">View artifacts →</a>
+              <p class="tag">ML-filtered options trading strategy</p>
+              <h3>Volatility Risk Premium Harvester</h3>
+              <p>Designed and built an options trading strategy that earns the volatility risk premium from selling short-dated, far out-of-the-money cash-secured puts.</p>
+              <ul>
+                <li>Modeled implied vs realized volatility for signal</li>
+                <li>Trained an XGBoost classifier using a simplified triple-barrier labeling method to filter poorly performing stocks</li>
+                <li>Developed a dashboard for trade and equity tracking that also runs the entire data download, processing and modeling pipelines</li>
+                <li>Earned a live, realistic paper-traded CAGR of 9.8%, a Sharpe ratio of 2.98 and a max drawdown of 1.88%</li>
+              </ul>
+              <a class="btn btn-primary" href="https://highvoltage.tail6ec8d.ts.net:8443/" target="_blank" rel="noopener">Open dashboard →</a>
             </div>
           </article>
         </div>
@@ -194,104 +253,78 @@
     <!-- ============ ARTIFACTS ============ -->
     <section id="artifacts" class="section alt">
       <div class="container">
-        <h2>Artifacts</h2>
-        <p class="section-intro">Evidence of the work: reports, video, photos and code. Each one notes what it shows I can do.</p>
-
-        <div class="filters" role="group" aria-label="Filter artifacts">
-          <button class="filter active" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter" data-filter="report" aria-pressed="false">Reports</button>
-          <button class="filter" data-filter="video" aria-pressed="false">Video</button>
-          <button class="filter" data-filter="photo" aria-pressed="false">Photos</button>
-          <button class="filter" data-filter="app" aria-pressed="false">Live apps</button>
-          <button class="filter" data-filter="code" aria-pressed="false">Code</button>
-        </div>
-
-        <div class="artifacts">
-          <!-- LIVE APPS (Streamlit). EDIT: titles, descriptions and "Shows" lines -->
-          <article class="artifact" data-type="app">
-            <div class="artifact-icon" aria-hidden="true">APP</div>
-            <p class="badge">Live Streamlit app</p>
-            <h3>[App 1 title]</h3>
-            <p>[What the app does and who it's for.] <strong>Shows:</strong> [Python, data analysis, UI design…]</p>
-            <a class="link" href="https://highvoltage.tail6ec8d.ts.net/" target="_blank" rel="noopener">Launch app →</a>
-          </article>
-
-          <article class="artifact" data-type="app">
-            <div class="artifact-icon" aria-hidden="true">APP</div>
-            <p class="badge">Live Streamlit app</p>
-            <h3>[App 2 title]</h3>
-            <p>[What the app does and who it's for.] <strong>Shows:</strong> [Python, data analysis, UI design…]</p>
-            <a class="link" href="https://highvoltage.tail6ec8d.ts.net:8443/" target="_blank" rel="noopener">Launch app →</a>
-          </article>
-          <!-- REPORT: drop the PDF into assets/docs/ -->
-          <article class="artifact" data-type="report">
+        <h2>Research paper</h2>
+        <div class="artifacts single">
+          <!-- REPORT: group project papers in assets/docs/ -->
+          <article class="artifact wide" data-type="report">
             <div class="artifact-icon" aria-hidden="true">PDF</div>
-            <h3>[Report title]</h3>
-            <p>[One line: what it is.] <strong>Shows:</strong> [technical writing, analysis…]</p>
-            <a class="link" href="assets/docs/report1.pdf" target="_blank" rel="noopener">Read the report →</a>
+            <p class="tag">Group project · CSC 503 / SENG 474 · University of Victoria</p>
+            <h3>Post-Disaster Damage Detection and Classification</h3>
+            <p class="authors">Lucy Cheam, Riley Chow, Troy Dwyer, Steve Mitchell</p>
+            <ol class="doc-list">
+              <li><a href="assets/docs/1_proposal.pdf" target="_blank" rel="noopener"><span>Proposal</span> Damage Detection: Classification With Machine Learning</a></li>
+              <li><a href="assets/docs/2_background.pdf" target="_blank" rel="noopener"><span>Background</span> Post-Disaster Damage Detection: A Brief Review</a></li>
+              <li><a href="assets/docs/3_solution.pdf" target="_blank" rel="noopener"><span>Solution</span> Post-Disaster Damage Detection and Classification</a></li>
+              <li><a href="assets/docs/4_evaluation.pdf" target="_blank" rel="noopener"><span>Evaluation</span> Post-Disaster Damage Detection and Classification</a></li>
+            </ol>
           </article>
-
-          <!-- VIDEO: paste a YouTube video ID in the src (youtube-nocookie.com/embed/VIDEO_ID) -->
+        </div>
+<!-- ECE 515 VIDEO (removed from page; move back inside the artifacts div to show it again)
+          <!~~ VIDEO: when it's ready, delete the "coming soon" div below and un-comment the iframe block,
+               replacing VIDEO_ID with your YouTube video ID (the part after watch?v=) ~~>
           <article class="artifact wide" data-type="video">
+            <div class="video soon">
+              <p>ECE 515 video coming within the week</p>
+            </div>
+            <!~~
             <div class="video">
-              <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="[Video title]" loading="lazy"
+              <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="ECE 515 video" loading="lazy"
                 allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
             </div>
-            <h3>[Video title, e.g. Final presentation]</h3>
-            <p>[Context.] <strong>Shows:</strong> [presenting, demoing, explaining…]</p>
+            ~~>
+            <h3>ECE 515 video</h3>
+            <p>Coming within the week.</p>
           </article>
-
-          <!-- PHOTO -->
-          <article class="artifact" data-type="photo">
-            <img src="assets/img/artifact-photo1.jpg" alt="[Describe the photo]" loading="lazy" onerror="this.classList.add('missing')">
-            <h3>[Photo caption]</h3>
-            <p><strong>Shows:</strong> [hands-on build, teamwork, event…]</p>
-          </article>
-
-          <!-- CODE -->
-          <article class="artifact" data-type="code">
-            <div class="artifact-icon" aria-hidden="true">&lt;/&gt;</div>
-            <h3>[Repository name]</h3>
-            <p>[What the code does.] <strong>Shows:</strong> [language, design, testing…]</p>
-            <a class="link" href="https://github.com/sjmitche9" target="_blank" rel="noopener">View on GitHub →</a>
-          </article>
-        </div>
+-->
       </div>
     </section>
 
     <!-- ============ REFLECTION ============ -->
     <section id="reflection" class="section">
       <div class="container narrow">
-        <h2>Reflection on learning</h2>
-        <p class="section-intro">What happened, what it meant, and what I'll do differently.</p>
+        <h2>Reflection</h2>
 
         <div class="reflect">
           <article>
             <span class="step">01</span>
-            <h3>What I did</h3>
-            <p>[Describe a specific experience, e.g. a project that went sideways, a job that pushed you, a volunteer moment. Keep it concrete.]</p>
+            <h3>What I've done</h3>
+            <p>Transitioning from a trade based management position to tech hasn't been without challenges, but the more I overcome, the more motivation and confidence I muster. 
+              I've completed my first chapter in data science and education and looking forward.</p>
           </article>
           <article>
             <span class="step">02</span>
-            <h3>What I learned</h3>
-            <p>[The insight. Not "I learned teamwork", but what exactly changed in how you think or work, and why.]</p>
+            <h3>What I've learned</h3>
+            <p>It's possible to do something that you're not confident in if you put the time and effort in. I'm glad that I have experience in a technical and non-technical field. I'm almost through
+              the first semester of my Master's program and I feel like I'm ready for the rest.
+            </p>
           </article>
           <article>
             <span class="step">03</span>
             <h3>What I'll do next</h3>
-            <p>[How you'll apply it: a habit, a skill to build, a goal for next term or your career.]</p>
+            <p>I want to study as much theory and practice applications as I can before my program ends. I hope to apply a machine learning or deep learning algorithm to a term cybersecurity project. 
+              To prepare myself, I'll ensure that I'm taking the most relevant courses and learning the most recent concepts. I'll reach out to industry professionals to gain as much knowledge as I can. 
+              I'll also network around the university campus to see if any professors or guest speakers are looking for co-op students.
+
+            </p>
           </article>
         </div>
 
-        <blockquote class="pull">
-          [A one-sentence takeaway that sums up your growth.]
-        </blockquote>
 
         <h3 class="sub">Skills I'm growing</h3>
         <ul class="growth">
-          <li><span>[Skill 1]</span><span class="level">Confident</span></li>
-          <li><span>[Skill 2]</span><span class="level">Developing</span></li>
-          <li><span>[Skill 3]</span><span class="level">Just starting</span></li>
+          <li><span>Data science and machine learning</span><span class="level">Confident</span></li>
+          <li><span>AI development</span><span class="level">Developing</span></li>
+          <li><span>Cybersecurity</span><span class="level">Just starting</span></li>
         </ul>
       </div>
     </section>
@@ -299,11 +332,12 @@
     <!-- ============ CONTACT ============ -->
     <section id="contact" class="section alt">
       <div class="container narrow center">
-        <h2>Let's connect</h2>
-        <p>I'm open to [co-op positions / collaboration / questions about my work].</p>
+
+
+        <h2>Contact</h2>
         <div class="contact-links">
-          <a class="btn btn-primary" href="mailto:[your-email]">Email me</a>
-          <a class="btn" href="https://www.linkedin.com/in/[your-profile]" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-primary" href="mailto:sjmitche9@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/steve-mitchell-b5629845" target="_blank" rel="noopener">LinkedIn</a>
           <a class="btn" href="https://github.com/sjmitche9" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
